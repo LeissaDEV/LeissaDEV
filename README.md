@@ -3,7 +3,7 @@
 AI & ML student at Beykent University. I build robots (FRC, VEX) and the software that helps them see and decide.
 
 - 🏆 **VEX Robotics World Championship:** Energy Award (2023) · Team Spirit Award (2024)
-- 🤖 **VEX:** team member of VRC 34001A and 34001B
+- 🤖 **VEX:** former member of VRC 34001A and 34001B
 - 🦾 **FRC Team 7086:** mentor, former programming captain
 - 🧠 **Founder** of the Beykent AI & ML Club ([beuyapayzeka.com.tr](https://beuyapayzeka.com.tr))
 
