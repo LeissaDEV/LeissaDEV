@@ -12,7 +12,6 @@ AI & ML student at Beykent University. I build robots (FRC, VEX) and the softwar
 | Project | What it does | Stack |
 |---|---|---|
 | [monocular-distance](https://github.com/LeissaDEV/monocular-distance) | Distance to an object from a single camera: ArUco pose, a tracker, or YOLO | Python, OpenCV |
-| [voleyball-drills](https://github.com/LeissaDEV/voleyball-drills) | Volleyball drill editor for coaches. [Live demo](https://leissadev.github.io/voleyball-drills/) | TypeScript, Expo, Skia |
 
 ## Currently learning
 
