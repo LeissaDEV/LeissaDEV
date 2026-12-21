@@ -34,3 +34,4 @@ AI & ML student at **Beykent University** and a full-stack developer. I spend mo
 ### 🌐 Find Me Around
 - **Instagram:** [@leissabenn](https://instagram.com/leissabenn)
 - **Club Website:** [beuyapayzeka.com.tr](https://beuyapayzeka.com.tr)
+- **My Spotify** [leissq!](https://open.spotify.com/user/r1p9wtxcam1kf0nza3fsskbru?si=84e33d80500248ad)
