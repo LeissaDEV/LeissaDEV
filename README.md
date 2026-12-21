@@ -11,7 +11,9 @@ AI & ML student at Beykent University. I build robots (FRC, VEX) and the softwar
 
 | Project | What it does | Stack |
 |---|---|---|
+| [fixed-wing-rl-autoland](https://github.com/LeissaDEV/fixed-wing-rl-autoland) | PPO agent that takes off, flies a traffic pattern and lands a small plane in gusty wind. Lands 98% vs 30% for a simple classic autopilot at 8 m/s wind | Python, Gymnasium, Stable-Baselines3 |
 | [monocular-distance](https://github.com/LeissaDEV/monocular-distance) | Distance to an object from a single camera: ArUco pose, a tracker, or YOLO | Python, OpenCV |
+| [detection-guided-rover-rl](https://github.com/LeissaDEV/detection-guided-rover-rl) | PPO rover that drives to litter using only object-detector outputs (bearing + distance). 96.5% success vs 3.5% random | Python, Gymnasium, Stable-Baselines3 |
 
 ## Currently learning
 
