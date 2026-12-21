@@ -7,8 +7,8 @@ AI & ML student at **Beykent University** and a full-stack developer. I spend mo
 
 ### 🔧 What I'm Working On
 - **🤖 Robotics:** FIRST Robotics Competition **#7086** & VRC **#34001A / #34001B**
-- **🧠 AI & Club:** Co-founder & web lead at Beykent AI & ML Club (`beuyapayzeka.com.tr`)
-- **🚀 Active Projects:** `Targon`, `plane-rl`, `Claude-based-coding`, and `volleyball-drills`
+- **🧠 AI & Club:** Founder & web lead at Beykent AI & ML Club (`beuyapayzeka.com.tr`)
+- **🚀 Active Projects:** `Targon`, `Machine Learning projects`, and `Visual Processing as hand signs etc.`
 
 ---
 
